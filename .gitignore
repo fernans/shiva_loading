@@ -1,0 +1,52 @@
+# Reference copies of other projects (never publish)
+Copia de */
+Backup_old/
+backup/
+old/
+_old/
+_OLD_/
+Oculus*/
+Duplicad*/
+dev/
+www/
+cubensiscloud/
+node_modules/
+
+# Version control / IDE / OS metadata
+.git/
+.svn/
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln.docstates
+*.tmp
+*.temp
+*.log
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Loose credentials and certificates
+.env
+.env.*
+credentials*
+.git-credentials
+*.pem
+*.key
+*.p12
+*.pfx
+appsettings*.json
+web.config
+app.config
+
+# Toolchain build intermediates (Shiva3D / generic)
+build/
+debug/
+release/
+obj/
+bin/
+x64/
+x86/

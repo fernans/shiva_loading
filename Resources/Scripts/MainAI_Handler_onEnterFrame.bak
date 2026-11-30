@@ -1,0 +1,25 @@
+--------------------------------------------------------------------------------
+--  Handler.......... : onEnterFrame
+--  Author........... : 
+--  Description...... : 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+function MainAI.onEnterFrame (  )
+--------------------------------------------------------------------------------
+	
+	--
+	-- Write your code here, using 'this' as current AI instance.
+	-- This handler is called every frame.
+	--
+    local uri=this.sFileURI ( )
+    local curi=this.sConfURI ( )
+	if (uri~=nil) then
+        if (system.getInstallationStatus ( uri )==1) then
+            this.sFileURI ( nil )
+            system.launch ( uri, curi )
+        end
+    end
+--------------------------------------------------------------------------------
+end
+--------------------------------------------------------------------------------

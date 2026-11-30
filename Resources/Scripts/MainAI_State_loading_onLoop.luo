@@ -1,0 +1,22 @@
+
+
+
+
+
+
+
+function MainAI.loading_onLoop()
+
+
+
+
+
+local uri=this.sFileURI()
+local curi=this.sConfURI()
+if(uri~=nil)then
+if(system.getInstallationStatus(uri)==1)then
+this.ready()
+end
+end
+
+end

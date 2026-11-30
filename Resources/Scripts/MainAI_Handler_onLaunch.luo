@@ -1,0 +1,18 @@
+
+
+
+
+
+
+
+function MainAI.onLaunch()
+
+
+
+
+
+local uri=this.sFileURI()
+local curi=this.sConfURI()
+system.launch(uri,curi)
+
+end

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<?xml-stylesheet type="text/xsl" href="S3DStartup.xsl"?>
+
+<ExportReport name="S3DStartup" Compress_Size="75287" UnCompress_Size="527090" FileCount="12" >
+	<Resource Name="Scripts" Compress_Size="1371" UnCompress_Size="1978" FileCount="8" >
+		<File Name="MainAI_State_ready_onLeave" UnCompress_Size="153" Compress_Size="103" Extension="lub" />
+		<File Name="MainAI_State_loading_onEnter" UnCompress_Size="155" Compress_Size="105" Extension="lub" />
+		<File Name="MainAI_Handler_onInit" UnCompress_Size="465" Compress_Size="308" Extension="lub" />
+		<File Name="MainAI_State_ready_onLoop" UnCompress_Size="323" Compress_Size="234" Extension="lub" />
+		<File Name="MainAI_Handler_onLaunch" UnCompress_Size="254" Compress_Size="173" Extension="lub" />
+		<File Name="MainAI_State_ready_onEnter" UnCompress_Size="153" Compress_Size="103" Extension="lub" />
+		<File Name="MainAI_State_loading_onLoop" UnCompress_Size="320" Compress_Size="240" Extension="lub" />
+		<File Name="MainAI_State_loading_onLeave" UnCompress_Size="155" Compress_Size="105" Extension="lub" />
+	</Resource>
+	<Resource Name="HUD" Compress_Size="220" UnCompress_Size="397" FileCount="1" >
+		<File Name="splash" UnCompress_Size="397" Compress_Size="220" Extension="hud" />
+	</Resource>
+	<Resource Name="AIModels" Compress_Size="103" UnCompress_Size="171" FileCount="1" >
+		<File Name="MainAI" UnCompress_Size="171" Compress_Size="103" Extension="aim" />
+	</Resource>
+	<Resource Name="Textures" Compress_Size="73529" UnCompress_Size="524417" FileCount="1" >
+		<File Name="logo" UnCompress_Size="524417" Compress_Size="73529" Extension="dds" />
+	</Resource>
+	<Resource Name="Games" Compress_Size="64" UnCompress_Size="127" FileCount="1" >
+		<File Name="loading" UnCompress_Size="127" Compress_Size="64" Extension="gam" />
+	</Resource>
+</ExportReport>

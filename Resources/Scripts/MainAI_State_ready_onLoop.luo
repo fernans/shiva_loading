@@ -1,0 +1,18 @@
+
+
+
+
+
+
+
+function MainAI.ready_onLoop()
+
+
+
+
+
+if(not hud.isActionRunning(application.getCurrentUser(),"_.Show"))then
+hud.callAction(application.getCurrentUser(),"_.Hide")
+end
+
+end
